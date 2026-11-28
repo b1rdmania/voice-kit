@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Grok Bot install: paste the repo URL into a Grok Bot chat. `AGENTS.md` tells the installing agent which folder to copy. Grok Build uses the Claude Code install.
+
 ## 0.1.6 (2026-10-05)
 
 - Classify drafting posts, emails and messages under the supported Communication category.
