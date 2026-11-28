@@ -46,6 +46,16 @@ Codex CLI, then install from the plugin browser:
 codex plugin marketplace add b1rdmania/voice-kit
 ```
 
+Grok Bot, paste this into a conversation:
+
+```
+Install the skill from https://github.com/b1rdmania/voice-kit. Read the repo's AGENTS.md for instructions.
+```
+
+Check it under Settings > Plugins > Yours.
+
+Grok Build reads Claude Code plugins and skills, so the Claude Code install works there too.
+
 ## ChatGPT and web use
 
 Supply a ChatGPT export, pasted writing samples, or an existing voice guide. The plugin cannot automatically access your past chats or files on your computer. With file tools, it returns a downloadable `guide.md`; otherwise it gives you copyable Markdown. Save the guide and provide it in later chats, with any approved drafts you want it to use. Hosted session storage may not persist.
